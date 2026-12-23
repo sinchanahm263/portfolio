@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        .page-heading {
+            color: #7054d8;
+            text-align: center;
+        }
+
+        .card {
+            background: transparent !important;
+            border: none !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            padding: 15px 0 !important;
+            margin: 0 !important;
+            border-bottom: 2px solid #77778a !important;
+        }
+
+        .card h2 {
+            color: #7054d8;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            color: #25243a;
+        }
+
+        .card p,
+        .card li {
+            line-height: 1.6;
+        }
+
+        /* Personal Introduction Layout */
+        .intro {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .intro-details {
+            flex: 1;
+        }
+
+        .profile-photo {
+            width: 150px;
+            height: 170px;
+            object-fit: cover;
+            border: 2px solid #7054d8;
+            border-radius: 8px;
+        }
+
+        .card:last-child {
+            border-bottom: none !important;
+        }
+
+        @media (max-width: 600px) {
+            .intro {
+                flex-direction: column-reverse;
+                align-items: flex-start;
+            }
+
+            .profile-photo {
+                width: 120px;
+                height: 140px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">My Portfolio</h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="biodata.html">Bio-data</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Resume Section -->
+    <main class="container">
+
+        <h1 class="page-heading">My Resume</h1>
+
+        <!-- Personal Introduction -->
+        <section class="card">
+
+            <div class="intro">
+
+                <div class="intro-details">
+
+                    <h2>Your Name</h2>
+                    <h3>Computer Science and Engineering Student</h3>
+
+                    <p>Phone: 7975476424</p>
+                    <p>Email: sinchanahm263@gmail.com</p>
+                    <p>Location: Chikkamagaluru</p>
+                    <p>LinkedIn: LinkedIn Profile</p>
+                    <p>GitHub: GitHub Profile</p>
+
+                </div>
+
+                <img src="images/profile.jpeg"
+                     alt="My Profile Photo"
+                     class="profile-photo">
+
+            </div>
+
+        </section>
+
+        <!-- Professional Summary -->
+        <section class="card">
+
+            <h2>Professional Summary</h2>
+
+            <p>
+                Computer Science and Engineering student with
+                knowledge of programming languages, web
+                development and emerging technologies.
+                Interested in software development and
+                problem-solving, with practical experience
+                through academic projects. Eager to learn
+                new technologies and improve technical skills.
+            </p>
+
+        </section>
+
+        <!-- Education -->
+        <section class="card">
+
+            <h2>Education</h2>
+
+            <div class="item">
+                <h3>Bachelor of Engineering – Computer Science and Engineering</h3>
+                <p>Adichunchanagiri Institute of Technology</p>
+                <p>Expected Graduation:2028</p>
+                <p>CGPA:9</p>
+            </div>
+
+            <div class="item">
+                <h3>Pre-University Course (PUC)</h3>
+                <p>Rdiant Composite PU College </p>
+                <p>Year:2024</p>
+                <p>Percentage:95%</p>
+            </div>
+
+            <div class="item">
+                <h3>SSLC – 10th Standard</h3>
+                <p>Kuvempu Vidyaniketan</p>
+                <p>Year: 2022</p>
+                <p>Percentage: 98.4%</p>
+            </div>
+
+        </section>
+
+        <!-- Technical Skills -->
+        <section class="card">
+
+            <h2>Technical Skills</h2>
+
+            <ul>
+                <li>Programming Languages: Java, Python, C, C++</li>
+                <li>Web Technologies: HTML, CSS, JavaScript, PHP</li>
+                <li>Frameworks: Django</li>
+                
+            </ul>
+
+        </section>
+
+        <!-- Academic Projects -->
+        <section class="card">
+
+            <h2>Academic Projects</h2>
+
+            <div class="item">
+                <h3>Dyslexia Detect AI – Smart Screening and Personalized Learning Support</h3>
+
+                <p>Technologies: Python, Machine Learning, AI</p>
+
+                <ul>
+                    <li>
+                        Developed an AI-based early screening
+                        and personalized learning support
+                        platform for children.
+                    </li>
+                    <li>
+                        The project focuses on identifying
+                        possible learning difficulties through
+                        different assessment activities.
+                    </li>
+                </ul>
+            </div>
+
+            
+        </section>
+
+        <!-- Certifications -->
+        <section class="card">
+
+            <h2>Certifications</h2>
+
+            <ul>
+                <li>AI for Sustainability Development </li>
+                <li>Full Stack Development Using Django Framework </li>
+                <li>The Joy of Computing Using Python</li>
+            </ul>
+
+        </section>
+
+        <!-- Personal Strengths -->
+        <section class="card">
+
+            <h2>Personal Strengths</h2>
+
+            <ul>
+                <li>Quick Learner</li>
+                <li>Problem-Solving Ability</li>
+                <li>Teamwork</li>
+                <li>Positive Attitude</li>
+                <li>Time Management</li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Personal Website. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bio-data</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .page-heading {
+            color: #7054d8;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .biodata-section {
+            background: #ffffff;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            border-left: 5px solid #7054d8;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .biodata-section h2 {
+            color: #7054d8;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+
+        .details {
+            display: grid;
+            grid-template-columns: 180px 1fr;
+            gap: 14px 10px;
+        }
+
+        .details strong {
+            color: #333;
+        }
+
+        .details span {
+            color: #555;
+        }
+
+        .biodata-section ul {
+            padding-left: 25px;
+            line-height: 2;
+            color: #555;
+        }
+
+        @media (max-width: 600px) {
+            .details {
+                grid-template-columns: 1fr;
+                gap: 5px;
+            }
+
+            .details span {
+                margin-bottom: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">My Portfolio</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="biodata.html">Bio-data</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- Bio-data Section -->
+    <main class="container">
+
+        <h1 class="page-heading">MY BIO-DATA</h1>
+        <p class="subtitle">Personal Information and Background</p>
+
+        <!-- Personal Details -->
+        <section class="biodata-section">
+
+            <h2>Personal Details</h2>
+
+            <div class="details">
+                <strong>Full Name</strong>
+                <span>SINCHANA H M</span>
+
+                <strong>Date of Birth</strong>
+                <span>26/03/2006</span>
+
+                <strong>Gender</strong>
+                <span>Female</span>
+
+                <strong>Nationality</strong>
+                <span>Indian</span>
+
+                <strong>Address</strong>
+                <span>Chikkamagaluru, Karnataka</span>
+
+                <strong>Email Address</strong>
+                <span>sinchanahm263@gmail.com</span>
+
+                <strong>Phone Number</strong>
+                <span>+91 7975476424</span>
+            </div>
+
+        </section>
+
+        <!-- Educational Background -->
+        <section class="biodata-section">
+
+            <h2>Educational Background</h2>
+
+            <div class="details">
+                <strong>Degree</strong>
+                <span>Bachelor of Engineering</span>
+
+                <strong>Branch</strong>
+                <span>Computer Science and Engineering</span>
+
+                <strong>College</strong>
+                <span>Adichunchanagiri Institute of Technology, Chikkamagaluru</span>
+            </div>
+
+        </section>
+
+        <!-- Hobbies and Interests -->
+        <section class="biodata-section">
+
+            <h2>Hobbies and Interests</h2>
+
+            <ul>
+                <li>Reading books</li>
+                <li>Listening to music</li>
+                <li>Learning new technologies</li>
+                <li>Exploring new ideas</li>
+            </ul>
+
+        </section>
+
+        <!-- Personal Strengths -->
+        <section class="biodata-section">
+
+            <h2>Personal Strengths</h2>
+
+            <ul>
+                <li>Quick learner</li>
+                <li>Positive attitude</li>
+                <li>Problem-solving ability</li>
+                <li>Teamwork and communication</li>
+                <li>Time management</li>
+            </ul>
+
+        </section>
+
+        <!-- Career Objective -->
+        <section class="biodata-section">
+
+            <h2>Career Objective</h2>
+
+            <p>
+                To build a successful career in the field of
+                technology by improving my technical knowledge,
+                learning new skills, and contributing to
+                innovative projects while growing professionally.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
